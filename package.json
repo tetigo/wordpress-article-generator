@@ -1,0 +1,15 @@
+{
+  "name": "wordpress-article-generator",
+  "version": "1.0.0",
+  "description": "Sistema completo para geração de artigos WordPress usando inteligência artificial, com backend em FastAPI e frontend em React.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/server-memory": "^2025.9.25"
+  }
+}

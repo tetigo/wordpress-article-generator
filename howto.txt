@@ -1,0 +1,34 @@
+Crie um app gerador de artigos de wordpress. 
+Na pagina principal temos informações como 
+Geração Inteligente: Utilize a poderosa API da OpenAI para gerar artigos relevantes e bem estruturados, 
+Personalização: Personalize o estilo, tom e formato dos artigos de acordo com suas necessidades. 
+Gerenciamento: Mantenha todos os seus artigos organizados e acessíveis de um só lugar. 
+Tambem tem no header: Login e Registrar alem de Home. 
+Temos no body a informação: Crie artigos de alta qualidade para seu blog Wordpress usando inteligência artificial. 
+Economize tempo e mantenha a consistência em seu conteúdo. 
+O titulo: Gerador de Artigos WordPress com IA. Além do botão Começar. 
+Na pagina de Login temos os campos de nome e senha, alem do botão entrar e registre-se. 
+Na pagina Criar Conta temos os inputs: nome, email, senha, confirmar senha, alem dos botão registrar e faça login. 
+Então antes do sistema gerar qualquer coisa, é preciso fazer autenticação. 
+Na tela de Geração de artigos temos no header: Home, Gerar Artigo, Meus Artigos e botão sair. 
+Titulo no body: Gerar Artigo. 
+Inputs: Tópico do Artigo(placeholder: Ex: Como fazer marketing digital para pequenas empresas)(label abaixo do input: digite um topico especifico para seu artigo), 
+Descrição(placeholder: Descreva detalhadamente o que você quer que o artigo aborde, incluindo pontos especificos, exemplos desejados, etc)(abaixo do input: Quanto mais detalhada a descriçaõ , melhor será  o resultado), 
+Tom do Artigo(placeholder: Profissional, dentre os possiveis: Profissional, Casual, Formal, Amigavel, Especialista)(Abaixo do input: Escolha o tom que melhor se adequa ao seu publico), 
+Tamanho do Artigo(placeholder: Médio - 800 a 1200 palavras, dentre as possiveis opções: Curto- 500 a 700 palavras, o medio que já descrevi e o Longo-1500 a 2000 palavras)(abaixo do input: escolha o tamanho indeal para seu conteudo), 
+e botão Gerar e Salvar Artigo. 
+Ao clicar ele vai lá na api da open ai pra gerar e devolve conteudo. 
+A Pagina Meus Artigos contem botão para Gerar novo artigo, alem da listagem dos meus artigos, 
+cada item da listagem contem: titulo, data da criação e ações: ver, excluir. 
+O botão de exclusão requisita confirmação. 
+A pagina de visualização do artigo contem toda a informação retornada pela llm, alem de botão para voltar para meus artigos. 
+A visualização do artigo é estruturada da melhor maneira possivel para ser bonita e da maneira como colocariamos lá no wordpress:
+ (titulo, slug, meta-descriçaõ, palavras-chaves, conteudo, etc)
+Quero que crie em backend e frontend separados. Me diga o que acha da stack sugerida abaixo, ou me dê uma melhor para esse caso.
+Frontend: React, pode usar bootstrap para os componentes, ou outro de sua escolha que fique mais simples para novatos, mas continue bonito e elegante
+Backend: Python (FastAPI), usando as melhores praticas, separação de camadas, etc
+Banco de Dados: Pode ser sqlite e depois mudar para MongoDB, talvez usando um orm simples e poderoso para fazer essa implementação
+Integração com API externa, no caso OpenAI, mas de maneira que eu consiga substituir facilmente por outra LLM sem ter que alterar muito codigo
+Quero que tanto o frontend quanto backend sejam feitos de maneira simples, clara, que até um novato consiga dar continuidade caso necessário,
+mas que faça usos das boas praticas, separação em camadas, etc. Tudo como um senior, mas feito de maneira simples pra um novato.
+Sistema de login, signup você pode decidir qual o melhor, mas talvez possa usar jwt e salvar no banco não a senha real mas a criptografada apenas para usar com jwt, etc. Me diga qual a melhor para esse sistema.
